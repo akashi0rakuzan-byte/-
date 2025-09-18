@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>агык.</title>
+</head>
+<body>
+  <h1>скрипты</h1>
+  <p>1.первый скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/VapeVoidware/VWExtra/main/NightsInTheForest.lua", true))()
+2.второй скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/VapeVoidware/VW-Add/main/nightsintheforest.lua", true))()
+3.третий скрипт: loadstring(game:HttpGet('https://raw.githubusercontent.com/sudaisontopxd/PhantomFlux/refs/heads/main/99NightsInTheForest', true))()
+4.четвёр скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/Chavels123/Loader/refs/heads/main/loader.lua", true))()
+5.пятый  скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/H4xScripts/Loader/refs/heads/main/loader.lua", true))().</p>
+  <p>6.шестой скрипт: loadstring(game:HttpGet("https://gitlab.com/r_soft/main/-/raw/main/LoadUB.lua"))() 
+7.седьм  скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/Sufyan123-bit/Scripts/refs/heads/main/99nightsintheforestscript.lua", true))()
+8.восмой скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/99nightsscripts/main/autofood.lua"))()
+9.девят  скрипт: loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/255ac567ced3dcb9e69aa7e44c423f19.lua", true))()
+10.десят скрипт: loadstring(game:HttpGet("https://raw.githubusercontent.com/Kenniel123/99-Nights-in-the-Forest/refs/heads/main/99%20Nights%20in%20the%20Forest"))()
+</p>
+</body>
+</html>
